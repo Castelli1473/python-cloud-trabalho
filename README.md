@@ -1,1 +1,4 @@
-# python-cloud-trabalho
+- Mostrar infos de um repositório no GitHub
+- Mostrar clima de Curitiba
+- Guardar/listar alunos em JSON
+- API Flask com rotas básicas
